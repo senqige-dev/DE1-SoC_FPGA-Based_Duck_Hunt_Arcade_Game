@@ -1,1 +1,0 @@
-# DE1-SoC_FPGA-Based_Duck_Hunt_Arcade_Game
